@@ -19,19 +19,13 @@
 			"bonuses" : {
 				"archers" :	{ 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "archer", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "archer", "includeUpgrades": true} 
 					],
 					"type" : "NO_DISTANCE_PENALTY"
 				},
 				"elves" :  { 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "woodElf", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
 					],
 					"type" : "NO_DISTANCE_PENALTY"
 				}

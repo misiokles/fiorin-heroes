@@ -19,10 +19,7 @@
 			"bonuses" : {
 				"ammoCart" : { 
 					"limiters" : [ 
-							{ 
-								"parameters" : [ "ammoCart", false ], 
-								"type" : "CREATURE_TYPE_LIMITER" 
-							} 
+							{"type": "CREATURE_TYPE_LIMITER", "creature": "ammoCart", "includeUpgrades": false} 
 						],
 						"type" : "SPELL_AFTER_ATTACK",
 						"subtype" : "spell.landMine",

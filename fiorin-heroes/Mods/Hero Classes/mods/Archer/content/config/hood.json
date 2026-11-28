@@ -23,9 +23,8 @@
 					"subtype": 	"resource.gold",
 					"val" : 	200
 				},
-				"noevil" :	{
-					"type": 	"NONEVIL_ALIGNMENT_MIX"
-				},
+				"noevil" :	{"type": "ALIGNMENT_MIX", "subtype": "alignmentGood"},
+"noevilV18" : {"type": "ALIGNMENT_MIX", "subtype": "alignmentNeutral"},
 				"diplomacy" : {
 					"type": "WANDERING_CREATURES_JOIN_BONUS",
 					"val" : 1,

@@ -16,9 +16,7 @@
 		],
 		"specialty" : {
 			"bonuses" : {
-				"fireShield" : {
-						"type" : "FIRE_SHIELD"
-				},
+				"fireShield" : {"type": "COMBAT_EVENT_TRIGGER", "subtype": "fireShield", "addInfo": {}},
 				"fireMagic" : {
 					"subtype" : "fire",
 					"type" : "MAGIC_SCHOOL_SKILL",
@@ -28,10 +26,7 @@
 				},
 				"fireImmFam" : {
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "familiar", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "familiar", "includeUpgrades": true} 
 					],
 					"subtype" : "spellSchool.fire",
 					"type" : "SPELL_DAMAGE_REDUCTION",
@@ -39,10 +34,7 @@
 				},
 				"fireImmGog" :	{
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "gog", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "gog", "includeUpgrades": true} 
 					],
 					"subtype" : "spellSchool.fire",
 					"type" : "SPELL_DAMAGE_REDUCTION",
@@ -50,10 +42,7 @@
 				},
 				"fireImmHounds" : {
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "hellHound", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "hellHound", "includeUpgrades": true} 
 					],
 					"subtype" : "spellSchool.fire",
 					"type" : "SPELL_DAMAGE_REDUCTION",
@@ -61,10 +50,7 @@
 				},
 				"fireImmHDemon" : {
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "demon", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "demon", "includeUpgrades": true} 
 					],
 					"subtype" : "spellSchool.fire",
 					"type" : "SPELL_DAMAGE_REDUCTION",
@@ -72,10 +58,7 @@
 				},
 				"fireImmFiends" : {
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "pitFiend", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "pitFiend", "includeUpgrades": true} 
 					],
 					"subtype" : "spellSchool.fire",
 					"type" : "SPELL_DAMAGE_REDUCTION",
@@ -83,10 +66,7 @@
 				},
 				"fireImmEfreet" : {
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "efreet", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "efreet", "includeUpgrades": true} 
 					],
 					"subtype" : "spellSchool.fire",
 					"type" : "SPELL_DAMAGE_REDUCTION",
@@ -94,10 +74,7 @@
 				},
 				"fireImmDevils" : {
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "devil", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "devil", "includeUpgrades": true} 
 					],
 					"subtype" : "spellSchool.fire",
 					"type" : "SPELL_DAMAGE_REDUCTION",

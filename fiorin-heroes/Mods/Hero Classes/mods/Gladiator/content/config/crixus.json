@@ -18,44 +18,33 @@
 		"specialty" : {
 			"bonuses" : {
 				"fearless" :	{ 
-					"type" : "FEARLESS"
-				},
+					"type" : "FEARFUL", 
+					"valueType" : "AT_MOST", 
+					"val" : 0},
 				"defRed" : { 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "swordsman", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
 					],
 					"type" : "ENEMY_DEFENCE_REDUCTION",
 					"val" : 10
 				},
 				"addRetal": { 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "swordsman", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
 					],
 					"type" : "ADDITIONAL_RETALIATION",
 					"val" : 1
 				},
 				"doubleDmg" : { 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "swordsman", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
 					],
 					"type" : "DOUBLE_DAMAGE_CHANCE",
 					"val" : 5
 				},
 				"health" : { 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "swordsman", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
 					],
 			           "type": "STACK_HEALTH",
 			           "val": 10,
@@ -63,10 +52,7 @@
 				},
 				"addAtack" :	{ 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "swordsman", false ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": false} 
 					],
 					"type" : "ADDITIONAL_ATTACK",
 					"val" : 1

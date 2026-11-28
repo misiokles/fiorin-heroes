@@ -6,13 +6,20 @@
     "licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
     "contact" : "http://fior.in",
     "modType" : "Heroes",
-    "version" : "0.22",
+    "version" : "0.23",
 	"compatibility" :
 	{
 		"min" : "1.5.0"
 	},
 	"changelog" :
 	{
+		"0.23" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
+			"Migrated Rebirth, Fire Shield to COMBAT_EVENT_TRIGGER definitions.",
+			"Migrated Fearless to FEARFUL with AT_MOST 0.",
+			"Replaced non-evil alignment mixing with good and neutral ALIGNMENT_MIX bonuses.",
+			"Updated creature limiters to named creature and includeUpgrades fields."
+		],
 		"0.22"   : [ "Folders reorganisation" ],
 		"0.21"   : [ "Polish translation added by FallainBlack" ],
 		"0.2"   : [ "Update to vcmi-1.5 format" ],

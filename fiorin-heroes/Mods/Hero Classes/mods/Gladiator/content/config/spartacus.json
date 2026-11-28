@@ -18,40 +18,28 @@
 			"bonuses" : {
 				"selfMorale" : { 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "swordsman", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
 					],
 					"type" : "MORALE",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX"
+					"valueType" : "AT_LEAST"
 				},
 				"doubleDmg" :	{ 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "swordsman", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
 					],
 					"type" : "DOUBLE_DAMAGE_CHANCE",
 					"val" : 10
 				},
 				"defensive" :{ 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "swordsman", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
 					],
 					"type" : "DEFENSIVE_STANCE"
 				},
 				"hateSwordman" :	{ 
 						"limiters" : [ 
-							{ 
-								"parameters" : [ "swordsman", true ], 
-								"type" : "CREATURE_TYPE_LIMITER" 
-							} 
+							{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
 						],
 					"type" : "HATE",
 					"subtype" : "creature.swordsman",
@@ -59,10 +47,7 @@
 				},
 				"hateCrusader" : { 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "swordsman", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
 					],
 					"type" : "HATE",
 					"subtype" : "creature.crusader",

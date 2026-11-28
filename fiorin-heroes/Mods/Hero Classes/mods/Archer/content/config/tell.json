@@ -20,50 +20,35 @@
 			"bonuses" : {
 				"addAttack" : { 
 					"limiters" : [ 
-						{ 
-						"parameters" : [ "woodElf", false ], 
-						"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": false} 
 					],
 					"type" : "ADDITIONAL_ATTACK"
 				},
 				"elves_luck" : { 
 					"limiters" : [ 
-						{ 
-						"parameters" : [ "woodElf", true ], 
-						"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
 					],
 					"type" : "LUCK",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX"
+					"valueType" : "AT_LEAST"
 				},
 				"archers_luck" :{ 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "archer", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "archer", "includeUpgrades": true} 
 					],
 					"type" : "LUCK",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX"
+					"valueType" : "AT_LEAST"
 				},
 				"elves_shoot" : { 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "woodElf", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
 					],
 					"type" : "FREE_SHOOTING"
 				},
 				"archers_shot" : { 
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "archer", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "archer", "includeUpgrades": true} 
 					],
 					"type" : "FREE_SHOOTING"
 				}

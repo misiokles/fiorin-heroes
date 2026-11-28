@@ -21,10 +21,7 @@
 					"subtype" : "spell.summonSkeletons",
 					"val" : 30,
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "lich", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "lich", "includeUpgrades": true} 
 					]
 				},
 				"resurrects" : {
@@ -32,10 +29,7 @@
 					"subtype" : "spell.summonSkeletons",
 					"val" : 0,
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "lich", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "lich", "includeUpgrades": true} 
 					]
 				},
 				"castsAmount" :
@@ -43,17 +37,12 @@
 					"type" : "CASTS",
 					"val" : 1,
 					"limiters" : [ 
-						{ 
-							"parameters" : [ "lich", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "lich", "includeUpgrades": true} 
 					]
 				},
 				"free_shot" : { 
 					"limiters" : [ 
-						{ "parameters" : [ "lich", true ], 								
-						"type" : "CREATURE_TYPE_LIMITER" 
-						} 
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "lich", "includeUpgrades": true} 
 					],
 					"type" : "FREE_SHOOTING" 
 				}

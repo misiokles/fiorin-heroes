@@ -21,7 +21,7 @@
 					"limiters" : [ "SHOOTER_ONLY"],
 					"type" : "LUCK",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX"
+					"valueType" : "AT_LEAST"
 					},
 				"def_redo" : {	
 					"limiters" : [ "SHOOTER_ONLY"],

@@ -22,16 +22,7 @@
 					"addInfo" : "creature.zombie",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"rebirth" :	{ 
-					"limiters" : [ 
-						{ 
-							"parameters" : [ "walkingDead", true ], 
-							"type" : "CREATURE_TYPE_LIMITER" 
-						} 
-					],
-					"type" : "REBIRTH",
-					"val" : 30
-				}
+				"rebirth" :	{"limiters": [{"type": "CREATURE_TYPE_LIMITER", "creature": "walkingDead", "includeUpgrades": true}], "type": "COMBAT_EVENT_TRIGGER", "val": 30, "subtype": "rebirth", "addInfo": {"guaranteed": false}}
 			}
 		},
 		"texts" : {
