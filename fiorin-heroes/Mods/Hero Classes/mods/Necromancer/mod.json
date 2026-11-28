@@ -5,10 +5,12 @@
 	"modType" : "Heroes",
 	"name" : "Necromancer",
 	"heroes" : [
-			"config/yarina",
-			"config/rebecca",
-			"config/lord"
+		"config/yarina",
+		"config/rebecca",
+		"config/lord"
 	],
-	"spells" : [ "config/summonSkeletons" ],
+	"spells" : [
+		"config/summonSkeletons"
+	],
 	"version" : "0.5"
 }

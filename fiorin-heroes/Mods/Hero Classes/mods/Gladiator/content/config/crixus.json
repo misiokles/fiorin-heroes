@@ -1,8 +1,16 @@
 {
 	"crixus" : {
 		"army" : [
-			{ "creature" : "swordsman", "max" : 5, "min" : 3 },
-			{ "creature" : "swordsman", "max" : 5, "min" : 3 }
+			{
+				"creature" : "swordsman",
+				"max" : 5,
+				"min" : 3
+			},
+			{
+				"creature" : "swordsman",
+				"max" : 5,
+				"min" : 3
+			}
 		],
 		"class" : "gladiator",
 		"images" : {
@@ -12,47 +20,74 @@
 			"specialtySmall" : "crixus/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "armorer" },
-			{ "level" : "basic", "skill" : "offence" }
+			{
+				"level" : "basic",
+				"skill" : "armorer"
+			},
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"fearless" :	{ 
-					"type" : "FEARFUL", 
-					"valueType" : "AT_MOST", 
-					"val" : 0},
-				"defRed" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
+				"fearless" : {
+					"type" : "FEARFUL",
+					"valueType" : "AT_MOST",
+					"val" : 0
+				},
+				"defRed" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "ENEMY_DEFENCE_REDUCTION",
 					"val" : 10
 				},
-				"addRetal": { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
+				"addRetal" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "ADDITIONAL_RETALIATION",
 					"val" : 1
 				},
-				"doubleDmg" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
+				"doubleDmg" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "DOUBLE_DAMAGE_CHANCE",
 					"val" : 5
 				},
-				"health" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
+				"health" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : true
+						}
 					],
-			           "type": "STACK_HEALTH",
-			           "val": 10,
-			           "valueType": "PERCENT_TO_ALL",
+					"type" : "STACK_HEALTH",
+					"val" : 10,
+					"valueType" : "PERCENT_TO_ALL"
 				},
-				"addAtack" :	{ 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": false} 
+				"addAtack" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : false
+						}
 					],
 					"type" : "ADDITIONAL_ATTACK",
 					"val" : 1

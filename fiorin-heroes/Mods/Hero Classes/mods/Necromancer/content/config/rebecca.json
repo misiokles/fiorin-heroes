@@ -1,8 +1,16 @@
 {
 	"rebeccax" : {
 		"army" : [
-			{ "creature" : "halfling", "max" : 10, "min" : 5 },
-			{ "creature" : "woodElf", "max" : 5, "min" : 2 }
+			{
+				"creature" : "halfling",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "woodElf",
+				"max" : 5,
+				"min" : 2
+			}
 		],
 		"class" : "necromancer",
 		"images" : {
@@ -12,17 +20,37 @@
 			"specialtySmall" : "rebecca/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "archery" },
-			{ "skill" : "artillery", "level": "basic" }
+			{
+				"level" : "basic",
+				"skill" : "archery"
+			},
+			{
+				"skill" : "artillery",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"upgrade" :	{
+				"upgrade" : {
 					"subtype" : "creature.walkingDead",
 					"addInfo" : "creature.zombie",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"rebirth" :	{"limiters": [{"type": "CREATURE_TYPE_LIMITER", "creature": "walkingDead", "includeUpgrades": true}], "type": "COMBAT_EVENT_TRIGGER", "val": 30, "subtype": "rebirth", "addInfo": {"guaranteed": false}}
+				"rebirth" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "walkingDead",
+							"includeUpgrades" : true
+						}
+					],
+					"type" : "COMBAT_EVENT_TRIGGER",
+					"val" : 30,
+					"subtype" : "rebirth",
+					"addInfo" : {
+						"guaranteed" : false
+					}
+				}
 			}
 		},
 		"texts" : {

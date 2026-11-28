@@ -1,9 +1,21 @@
 {
 	"tell" : {
 		"army" : [
-			{ "creature" : "halfling", "max" : 10, "min" : 5 },
-			{ "creature" : "woodElf", "max" : 5, "min" : 2 },
-			{ "creature" : "archer", "max" : 5, "min" : 2 }
+			{
+				"creature" : "halfling",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "woodElf",
+				"max" : 5,
+				"min" : 2
+			},
+			{
+				"creature" : "archer",
+				"max" : 5,
+				"min" : 2
+			}
 		],
 		"class" : "archer",
 		"images" : {
@@ -13,42 +25,68 @@
 			"specialtySmall" : "tell/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "archery" },
-			{ "skill" : "artillery", "level": "basic" }
+			{
+				"level" : "basic",
+				"skill" : "archery"
+			},
+			{
+				"skill" : "artillery",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"addAttack" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": false} 
+				"addAttack" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : false
+						}
 					],
 					"type" : "ADDITIONAL_ATTACK"
 				},
-				"elves_luck" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
+				"elves_luck" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "LUCK",
 					"val" : 1,
 					"valueType" : "AT_LEAST"
 				},
-				"archers_luck" :{ 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "archer", "includeUpgrades": true} 
+				"archers_luck" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "archer",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "LUCK",
 					"val" : 1,
 					"valueType" : "AT_LEAST"
 				},
-				"elves_shoot" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
+				"elves_shoot" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "FREE_SHOOTING"
 				},
-				"archers_shot" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "archer", "includeUpgrades": true} 
+				"archers_shot" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "archer",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "FREE_SHOOTING"
 				}

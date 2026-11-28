@@ -1,9 +1,21 @@
 {
 	"hood" : {
 		"army" : [
-			{ "creature" : "rogue", "max" : 15, "min" : 5 },
-			{ "creature" : "woodElf", "max" : 10, "min" : 5 },
-			{ "creature" : "monk", "max" : 2, "min" : 1 }
+			{
+				"creature" : "rogue",
+				"max" : 15,
+				"min" : 5
+			},
+			{
+				"creature" : "woodElf",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "monk",
+				"max" : 2,
+				"min" : 1
+			}
 		],
 		"class" : "archer",
 		"images" : {
@@ -13,22 +25,34 @@
 			"specialtySmall" : "hood/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "archery" },
-			{ "skill" : "tactics", "level": "basic" }
+			{
+				"level" : "basic",
+				"skill" : "archery"
+			},
+			{
+				"skill" : "tactics",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
 				"gold" : {
-					"type": 	"GENERATE_RESOURCE",
-					"subtype": 	"resource.gold",
-					"val" : 	200
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 200
 				},
-				"noevil" :	{"type": "ALIGNMENT_MIX", "subtype": "alignmentGood"},
-"noevilV18" : {"type": "ALIGNMENT_MIX", "subtype": "alignmentNeutral"},
+				"noevil" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"noevilV18" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
+				},
 				"diplomacy" : {
-					"type": "WANDERING_CREATURES_JOIN_BONUS",
+					"type" : "WANDERING_CREATURES_JOIN_BONUS",
 					"val" : 1,
-					"valueType": "BASE_NUMBER",
+					"valueType" : "BASE_NUMBER",
 					"targetSourceType" : "SECONDARY_SKILL"
 				}
 			}

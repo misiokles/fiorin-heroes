@@ -1,8 +1,16 @@
 {
 	"helm" : {
 		"army" : [
-			{ "creature" : "halfling", "max" : 10, "min" : 5 },
-			{ "creature" : "gremlin", "max" : 20, "min" : 10 }
+			{
+				"creature" : "halfling",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "gremlin",
+				"max" : 20,
+				"min" : 10
+			}
 		],
 		"class" : "artificer",
 		"images" : {
@@ -12,26 +20,36 @@
 			"specialtySmall" : "helm/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "artillery" },
-			{ "level" : "basic", "skill" : "fireMagic" }
+			{
+				"level" : "basic",
+				"skill" : "artillery"
+			},
+			{
+				"level" : "basic",
+				"skill" : "fireMagic"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"ammoCart" : { 
-					"limiters" : [ 
-							{"type": "CREATURE_TYPE_LIMITER", "creature": "ammoCart", "includeUpgrades": false} 
-						],
-						"type" : "SPELL_AFTER_ATTACK",
-						"subtype" : "spell.landMine",
-						"val" : 100,
-						"valueType" : "BASE_NUMBER"
-					},
-				"landMine" : { 
+				"ammoCart" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "ammoCart",
+							"includeUpgrades" : false
+						}
+					],
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "spell.landMine",
+					"val" : 100,
+					"valueType" : "BASE_NUMBER"
+				},
+				"landMine" : {
 					"type" : "SPELL",
 					"subtype" : "spell.landMine",
 					"val" : 1
 				},
-				"landMine2" : { 
+				"landMine2" : {
 					"type" : "OPENING_BATTLE_SPELL",
 					"subtype" : "spell.landMine"
 				}

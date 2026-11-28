@@ -4,6 +4,8 @@
 	"description" : "Heretic Heroes",
 	"modType" : "Heroes",
 	"name" : "Heretic",
-	"heroes" : [ "config/baal" ],
+	"heroes" : [
+		"config/baal"
+	],
 	"version" : "0.5"
 }

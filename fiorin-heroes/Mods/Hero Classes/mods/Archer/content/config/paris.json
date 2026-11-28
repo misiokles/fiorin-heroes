@@ -1,8 +1,16 @@
 {
 	"paris" : {
 		"army" : [
-			{ "creature" : "pikeman", "max" : 20, "min" : 10 },
-			{ "creature" : "pikeman", "max" : 5, "min" : 4 }
+			{
+				"creature" : "pikeman",
+				"max" : 20,
+				"min" : 10
+			},
+			{
+				"creature" : "pikeman",
+				"max" : 5,
+				"min" : 4
+			}
 		],
 		"class" : "archer",
 		"images" : {
@@ -12,19 +20,29 @@
 			"specialtySmall" : "paris/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "estates" },
-			{ "skill" : "luck", "level": "basic" }
+			{
+				"level" : "basic",
+				"skill" : "estates"
+			},
+			{
+				"skill" : "luck",
+				"level" : "basic"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
 				"luck" : {
-					"limiters" : [ "SHOOTER_ONLY"],
+					"limiters" : [
+						"SHOOTER_ONLY"
+					],
 					"type" : "LUCK",
 					"val" : 1,
 					"valueType" : "AT_LEAST"
-					},
-				"def_redo" : {	
-					"limiters" : [ "SHOOTER_ONLY"],
+				},
+				"def_redo" : {
+					"limiters" : [
+						"SHOOTER_ONLY"
+					],
 					"type" : "ENEMY_DEFENCE_REDUCTION",
 					"val" : 10
 				}

@@ -1,8 +1,16 @@
 {
 	"hill" : {
 		"army" : [
-			{ "creature" : "archer", "max" : 15, "min" : 10 },
-			{ "creature" : "marksman", "max" : 5, "min" : 2 }
+			{
+				"creature" : "archer",
+				"max" : 15,
+				"min" : 10
+			},
+			{
+				"creature" : "marksman",
+				"max" : 5,
+				"min" : 2
+			}
 		],
 		"class" : "archer",
 		"images" : {
@@ -12,20 +20,34 @@
 			"specialtySmall" : "hill/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "archery" },
-			{ "level" : "basic", "skill" : "pathfinding" }
+			{
+				"level" : "basic",
+				"skill" : "archery"
+			},
+			{
+				"level" : "basic",
+				"skill" : "pathfinding"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"archers" :	{ 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "archer", "includeUpgrades": true} 
+				"archers" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "archer",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "NO_DISTANCE_PENALTY"
 				},
-				"elves" :  { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
+				"elves" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "NO_DISTANCE_PENALTY"
 				}

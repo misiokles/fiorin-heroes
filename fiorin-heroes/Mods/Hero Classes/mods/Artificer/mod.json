@@ -5,7 +5,7 @@
 	"modType" : "Heroes",
 	"name" : "Artificer",
 	"heroes" : [
-			"config/helm"
-		],
+		"config/helm"
+	],
 	"version" : "0.5"
 }

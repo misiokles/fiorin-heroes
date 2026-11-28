@@ -1,7 +1,11 @@
 {
 	"kira" : {
 		"army" : [
-			{ "creature" : "vampire", "max" : 8, "min" : 4 }
+			{
+				"creature" : "vampire",
+				"max" : 8,
+				"min" : 4
+			}
 		],
 		"class" : "deathknight",
 		"images" : {
@@ -11,8 +15,14 @@
 			"specialtySmall" : "kira/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "offence" },
-			{ "level" : "basic", "skill" : "diplomacy" }
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			},
+			{
+				"level" : "basic",
+				"skill" : "diplomacy"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
@@ -31,7 +41,7 @@
 					"addInfo" : "creature.vampire",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"zealot" :  {
+				"zealot" : {
 					"subtype" : "creature.zealot",
 					"addInfo" : "creature.vampireLord",
 					"type" : "SPECIAL_UPGRADE"
@@ -46,7 +56,7 @@
 					"addInfo" : "creature.vampireLord",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"woodElf": {
+				"woodElf" : {
 					"subtype" : "creature.woodElf",
 					"addInfo" : "creature.vampire",
 					"type" : "SPECIAL_UPGRADE"

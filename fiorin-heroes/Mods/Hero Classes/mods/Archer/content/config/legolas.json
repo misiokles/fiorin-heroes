@@ -1,8 +1,16 @@
 {
 	"legolas" : {
 		"army" : [
-			{ "creature" : "dwarf", "max" : 10, "min" : 5 },
-			{ "creature" : "swordsman", "max" : 10, "min" : 5 },
+			{
+				"creature" : "dwarf",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "swordsman",
+				"max" : 10,
+				"min" : 5
+			}
 		],
 		"class" : "archer",
 		"images" : {
@@ -12,106 +20,168 @@
 			"specialtySmall" : "legolas/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "archery" },
-			{ "level" : "basic", "skill" : "pathfinding" }
+			{
+				"level" : "basic",
+				"skill" : "archery"
+			},
+			{
+				"level" : "basic",
+				"skill" : "pathfinding"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"dwarves_luck" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "dwarf", "includeUpgrades": false} 
+				"dwarves_luck" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "dwarf",
+							"includeUpgrades" : false
+						}
 					],
 					"type" : "LUCK",
 					"val" : 1,
 					"valueType" : "AT_LEAST"
 				},
-				"swordmen_luck" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": false} 
+				"swordmen_luck" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : false
+						}
 					],
 					"type" : "LUCK",
 					"val" : 1,
 					"valueType" : "AT_LEAST"
 				},
-				"dwarves_morale" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "dwarf", "includeUpgrades": false} 
+				"dwarves_morale" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "dwarf",
+							"includeUpgrades" : false
+						}
 					],
 					"type" : "MORALE",
 					"val" : 1,
 					"valueType" : "AT_LEAST"
 				},
-				"swordmen_morale" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": false} 
+				"swordmen_morale" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : false
+						}
 					],
 					"type" : "MORALE",
 					"val" : 1,
 					"valueType" : "AT_LEAST"
 				},
-				"elves_shooting" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
+				"elves_shooting" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "FREE_SHOOTING"
 				},
-				"elves_distance" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
+				"elves_distance" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "NO_DISTANCE_PENALTY"
 				},
-				"elves_mpenalty" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
+				"elves_mpenalty" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "NO_MELEE_PENALTY"
 				},
-				"elves_wpenalty" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
+				"elves_wpenalty" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "NO_WALL_PENALTY"
 				},
-				"sharp_shooting" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "sharpshooter", "includeUpgrades": false} 
+				"sharp_shooting" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "sharpshooter",
+							"includeUpgrades" : false
+						}
 					],
 					"type" : "FREE_SHOOTING"
 				},
-				"sharp_mpenalty" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "sharpshooter", "includeUpgrades": false} 
+				"sharp_mpenalty" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "sharpshooter",
+							"includeUpgrades" : false
+						}
 					],
 					"type" : "NO_MELEE_PENALTY"
 				},
-				"elves_wyvern" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
+				"elves_wyvern" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "HATE",
 					"subtype" : "creature.wyvern",
 					"val" : 50
 				},
-				"sharp_wyvern" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "sharpshooter", "includeUpgrades": false} 
+				"sharp_wyvern" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "sharpshooter",
+							"includeUpgrades" : false
+						}
 					],
 					"type" : "HATE",
 					"subtype" : "creature.wyvern",
 					"val" : 50
 				},
-				"elves_wyvernM" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} 
+				"elves_wyvernM" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "HATE",
 					"subtype" : "creature.wyvernMonarch",
 					"val" : 50
 				},
-				"sharp_wyvernM" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "sharpshooter", "includeUpgrades": false} 
+				"sharp_wyvernM" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "sharpshooter",
+							"includeUpgrades" : false
+						}
 					],
 					"type" : "HATE",
 					"subtype" : "creature.wyvernMonarch",

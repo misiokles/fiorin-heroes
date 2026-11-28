@@ -1,8 +1,16 @@
 {
 	"lord" : {
 		"army" : [
-			{ "creature" : "skeleton", "max" : 10, "min" : 5 },
-			{ "creature" : "skeletonWarrior", "max" : 10, "min" : 5 }
+			{
+				"creature" : "skeleton",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "skeletonWarrior",
+				"max" : 10,
+				"min" : 5
+			}
 		],
 		"class" : "necromancer",
 		"images" : {
@@ -12,8 +20,14 @@
 			"specialtySmall" : "lord/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "necromancy" },
-			{ "level" : "basic", "skill" : "diplomacy" }
+			{
+				"level" : "basic",
+				"skill" : "necromancy"
+			},
+			{
+				"level" : "basic",
+				"skill" : "diplomacy"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
@@ -22,7 +36,7 @@
 					"addInfo" : "creature.skeleton",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"halberdier" :	{
+				"halberdier" : {
 					"subtype" : "creature.halberdier",
 					"addInfo" : "creature.skeletonWarrior",
 					"type" : "SPECIAL_UPGRADE"
@@ -32,27 +46,27 @@
 					"addInfo" : "creature.skeleton",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"masterGremlin" :	{
+				"masterGremlin" : {
 					"subtype" : "creature.masterGremlin",
 					"addInfo" : "creature.skeletonWarrior",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"imp" :	{
+				"imp" : {
 					"subtype" : "creature.imp",
 					"addInfo" : "creature.skeleton",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"familiar"	: {
+				"familiar" : {
 					"subtype" : "creature.familiar",
 					"addInfo" : "creature.skeletonWarrior",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"troglodyte" :	{
+				"troglodyte" : {
 					"subtype" : "creature.troglodyte",
 					"addInfo" : "creature.skeleton",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"infernalTroglodyte" :	{
+				"infernalTroglodyte" : {
 					"subtype" : "creature.infernalTroglodyte",
 					"addInfo" : "creature.skeletonWarrior",
 					"type" : "SPECIAL_UPGRADE"
@@ -67,16 +81,16 @@
 					"addInfo" : "creature.skeletonWarrior",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"gnoll" :	{
+				"gnoll" : {
 					"subtype" : "creature.gnoll",
 					"addInfo" : "creature.skeleton",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"gnollMarauder" :	{
+				"gnollMarauder" : {
 					"subtype" : "creature.gnollMarauder",
 					"addInfo" : "creature.skeletonWarrior",
 					"type" : "SPECIAL_UPGRADE"
-				},					
+				},
 				"pixie" : {
 					"subtype" : "creature.pixie",
 					"addInfo" : "creature.skeleton",
@@ -87,7 +101,7 @@
 					"addInfo" : "creature.skeletonWarrior",
 					"type" : "SPECIAL_UPGRADE"
 				},
-				"peasant" :	{
+				"peasant" : {
 					"subtype" : "creature.peasant",
 					"addInfo" : "creature.skeleton",
 					"type" : "SPECIAL_UPGRADE"

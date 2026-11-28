@@ -1,7 +1,11 @@
 {
 	"yarina" : {
 		"army" : [
-			{ "creature" : "lich", "max" : 6, "min" : 3 },
+			{
+				"creature" : "lich",
+				"max" : 6,
+				"min" : 3
+			}
 		],
 		"class" : "necromancer",
 		"images" : {
@@ -11,8 +15,14 @@
 			"specialtySmall" : "yarina/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "necromancy" },
-			{ "level" : "basic", "skill" : "wisdom" }
+			{
+				"level" : "basic",
+				"skill" : "necromancy"
+			},
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
@@ -20,31 +30,46 @@
 					"type" : "SPECIFIC_SPELL_POWER",
 					"subtype" : "spell.summonSkeletons",
 					"val" : 30,
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "lich", "includeUpgrades": true} 
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "lich",
+							"includeUpgrades" : true
+						}
 					]
 				},
 				"resurrects" : {
 					"type" : "SPELLCASTER",
 					"subtype" : "spell.summonSkeletons",
 					"val" : 0,
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "lich", "includeUpgrades": true} 
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "lich",
+							"includeUpgrades" : true
+						}
 					]
 				},
-				"castsAmount" :
-				{
+				"castsAmount" : {
 					"type" : "CASTS",
 					"val" : 1,
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "lich", "includeUpgrades": true} 
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "lich",
+							"includeUpgrades" : true
+						}
 					]
 				},
-				"free_shot" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "lich", "includeUpgrades": true} 
+				"free_shot" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "lich",
+							"includeUpgrades" : true
+						}
 					],
-					"type" : "FREE_SHOOTING" 
+					"type" : "FREE_SHOOTING"
 				}
 			}
 		},

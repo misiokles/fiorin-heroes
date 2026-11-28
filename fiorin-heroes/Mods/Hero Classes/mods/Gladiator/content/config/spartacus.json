@@ -1,7 +1,11 @@
 {
 	"spartacus" : {
 		"army" : [
-			{ "creature" : "swordsman", "max" : 11, "min" : 5 }
+			{
+				"creature" : "swordsman",
+				"max" : 11,
+				"min" : 5
+			}
 		],
 		"class" : "gladiator",
 		"images" : {
@@ -11,49 +15,75 @@
 			"specialtySmall" : "spartacus/specialtySmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "leadership" },
-			{ "level" : "basic", "skill" : "offence" }
+			{
+				"level" : "basic",
+				"skill" : "leadership"
+			},
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"selfMorale" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
+				"selfMorale" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "MORALE",
 					"val" : 1,
 					"valueType" : "AT_LEAST"
 				},
-				"doubleDmg" :	{ 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
+				"doubleDmg" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "DOUBLE_DAMAGE_CHANCE",
 					"val" : 10
 				},
-				"defensive" :{ 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
+				"defensive" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "DEFENSIVE_STANCE"
 				},
-				"hateSwordman" :	{ 
-						"limiters" : [ 
-							{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
-						],
+				"hateSwordman" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : true
+						}
+					],
 					"type" : "HATE",
 					"subtype" : "creature.swordsman",
 					"val" : 10
 				},
-				"hateCrusader" : { 
-					"limiters" : [ 
-						{"type": "CREATURE_TYPE_LIMITER", "creature": "swordsman", "includeUpgrades": true} 
+				"hateCrusader" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : true
+						}
 					],
 					"type" : "HATE",
 					"subtype" : "creature.crusader",
-					"val" : 5 
-					},
-				"maxRetal" : { 
+					"val" : 5
+				},
+				"maxRetal" : {
 					"type" : "UNLIMITED_RETALIATIONS"
 				}
 			}

@@ -5,7 +5,7 @@
 	"description" : "New hero classes",
 	"modType" : "Heroes",
 	"name" : "Hero Classes",
-	"heroClasses" : [ 
+	"heroClasses" : [
 		"config/archer",
 		"config/gladiator",
 		"config/artificer",

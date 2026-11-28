@@ -6,8 +6,8 @@
 	"name" : "Gladiator",
 	"heroes" : [
 		"config/spartacus",
-		"config/crixus",
+		"config/crixus"
 		//"config/flamma"
-		],
+	],
 	"version" : "0.5"
 }
